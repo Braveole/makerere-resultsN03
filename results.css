@@ -1,0 +1,141 @@
+
+/* General CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333333;
+}
+
+/* Page Header */
+.page-header {
+    text-align: center;
+    padding: 25px;
+}
+
+.page-header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.page-header h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+/* Metadata Bar */
+.metadata {
+    background-color: #EEEEEE;
+    text-align: center;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Results Container */
+.results-container {
+    padding: 25px;
+    overflow-x: auto;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    text-align: center;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+}
+
+/* Table Header */
+thead th {
+    background-color: #333333;
+    color: white;
+}
+
+/* Alternate Row Colours */
+tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #FFF8F4;
+}
+
+/* Grade Colour Coding */
+.grade-a {
+    color: green;
+    font-weight: bold;
+}
+
+.grade-b {
+    color: blue;
+    font-weight: bold;
+}
+
+.grade-c {
+    color: #B8860B;
+    font-weight: bold;
+}
+
+.grade-d {
+    color: orange;
+    font-weight: bold;
+}
+
+.grade-f {
+    color: red;
+    font-weight: bold;
+}
+
+/* Class Average Row */
+tfoot th, tfoot td {
+    background-color: #EEEEEE;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .results-container {
+        padding: 10px;
+    }
+
+    table {
+        min-width: 850px;
+    }
+
+    .page-header h1 {
+        font-size: 24px;
+    }
+
+    .page-header h2 {
+        font-size: 18px;
+    }
+}
